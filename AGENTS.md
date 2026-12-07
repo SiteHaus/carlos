@@ -69,6 +69,6 @@ Yap stores real people's chat, so these are hard rules:
 
 - Never commit `.env` (the bot token) or any `*.db` file (it holds people's chat).
 - Never edit or delete an old migration, and never drop the old tables. Add a new
-  migration instead (see "Old tables" in the README).
+  migration instead.
 - Never run a second copy of the bot against a token that's already running somewhere.
   Use your own test bot and server for development.
