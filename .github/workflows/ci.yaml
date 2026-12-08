@@ -12,7 +12,7 @@ jobs:
       MIX_ENV: test
 
     steps:
-      - uses: actions/checkout@4
+      - uses: actions/checkout@v4
 
       - uses: erlef/setup-beam@v1
         with:
