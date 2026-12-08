@@ -35,7 +35,8 @@ Run one copy per bot token; use your own test bot and server for development.
 
 ## Contributing
 
-`mix test` runs the suite (no Discord needed). See `AGENTS.md` for how the code is laid out.
+`mix test` runs the suite (no Discord needed). See `AGENTS.md` for how the code is laid out
+and `docs/` for how Carlos is run.
 Some old migrations create tables for removed features; leave them alone and add new
 migrations instead.
 
